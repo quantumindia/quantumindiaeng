@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { ContactForm } from "@/components/common/contact-form";
 import { companyDetails } from "@/data/company";
 
@@ -11,29 +11,40 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
+  const mapHref =
+    "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent(companyDetails.address);
+  const mapEmbedHref =
+    "https://www.google.com/maps?q=" +
+    encodeURIComponent(companyDetails.address) +
+    "&output=embed";
+  const whatsappHref = `https://wa.me/${companyDetails.phone.replace(/\D/g, "")}`;
+
   return (
     <main>
-      <section className="bg-navy-950 text-white">
-        <div className="page-gutter mx-auto max-w-[1440px] py-12 sm:py-16">
-          <nav aria-label="Breadcrumb" className="mb-6 text-xs text-white/65">
+      <section className="bg-white">
+        <div className="page-gutter mx-auto max-w-[1440px] pt-7 sm:pt-8">
+          <nav aria-label="Breadcrumb" className="text-xs text-steel-500">
             <ol className="flex items-center gap-2">
-              <li><Link href="/" className="hover:text-white">Home</Link></li>
-              <li aria-hidden="true">/</li>
-              <li aria-current="page" className="text-white">Contact</li>
+              <li><Link href="/" className="hover:text-orange-600">Home</Link></li>
+              <li aria-hidden="true"><ChevronRight size={13} /></li>
+              <li aria-current="page" className="text-navy-950">Contact</li>
             </ol>
           </nav>
-          <span className="eyebrow text-orange-300">Contact Quantum India Engineering</span>
-          <h1 className="mt-4 max-w-3xl text-[clamp(2.25rem,4vw,3rem)] font-extrabold leading-tight tracking-[-0.045em]">
-            Tell us about your application.
-          </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-white/75 sm:text-base">
-            Share product, process or project details and our team can help
-            identify a practical next step.
-          </p>
+          <div className="max-w-3xl py-10 sm:py-12">
+            <span className="eyebrow">Contact Quantum India Engineering</span>
+            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-extrabold leading-[1.12] tracking-[-0.045em] text-navy-950">
+              Tell us about your application.
+            </h1>
+            <p className="mt-4 max-w-2xl text-sm leading-7 text-steel-700 sm:text-lg sm:leading-8">
+              Share product, process or project details and our team can help
+              identify a practical next step.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section className="page-gutter py-12 sm:py-16">
+      <section className="page-gutter pb-14 pt-10 sm:pb-20 sm:pt-12">
         <div className="mx-auto grid max-w-[1440px] gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
           <div className="lg:pt-3">
             <span className="eyebrow">Get in touch</span>
@@ -49,37 +60,43 @@ export default function ContactPage() {
               <h3 className="text-sm font-bold text-navy-950">
                 {companyDetails.name}
               </h3>
-              <p className="mt-0.5 text-xs leading-5 text-steel-500">
-                {companyDetails.specialization}
+              <p className="mt-1 text-sm font-semibold text-steel-700">
+                {companyDetails.contactPerson}
               </p>
-              <address className="mt-4 space-y-2 text-xs leading-5 text-steel-700 not-italic">
-                <p>{companyDetails.address}</p>
-                <p>
-                  Mob:{" "}
-                  <a href="tel:+917388807828" className="hover:text-orange-600">
-                    {companyDetails.phone}
-                  </a>
+              <p className="text-xs text-steel-500">
+                {companyDetails.designation}
+              </p>
+              <address className="mt-5 space-y-3 text-sm leading-6 text-steel-700 not-italic">
+                <p className="flex gap-3">
+                  <MapPin size={17} className="mt-1 shrink-0 text-orange-600" />
+                  {companyDetails.address}
                 </p>
-                <p>
-                  Email:{" "}
-                  <a
-                    href={`mailto:${companyDetails.email}`}
-                    className="break-all hover:text-orange-600"
-                  >
-                    {companyDetails.email}
-                  </a>
-                </p>
+                <a href={`tel:${companyDetails.phone.replace(/\s/g, "")}`} className="flex items-center gap-3 hover:text-orange-600">
+                  <Phone size={17} className="text-orange-600" />
+                  {companyDetails.phone}
+                </a>
+                <a href={`mailto:${companyDetails.email}`} className="flex items-center gap-3 break-all hover:text-orange-600">
+                  <Mail size={17} className="shrink-0 text-orange-600" />
+                  {companyDetails.email}
+                </a>
+                <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-orange-600">
+                  <MessageCircle size={17} className="text-orange-600" />
+                  WhatsApp
+                </a>
               </address>
-              <p className="mt-4 text-xs leading-5 text-steel-500">
-                Get in touch to discuss product selection and application
-                requirements.
-              </p>
-              <Link
-                href="/downloads"
-                className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
-              >
-                Browse resources <ArrowUpRight size={15} aria-hidden="true" />
-              </Link>
+              <a href={mapHref} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600">
+                Open in Google Maps <ArrowUpRight size={15} />
+              </a>
+            </div>
+
+            <div className="mt-7 overflow-hidden rounded-lg border border-steel-200">
+              <iframe
+                title="Quantum India Engineering location"
+                src={mapEmbedHref}
+                className="h-[260px] w-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
 
