@@ -1,5 +1,4 @@
 import type { NavLink } from "@/types/site";
-import { industries } from "@/data/industries";
 import {
   getProductCategoryHref,
   productCategories,
@@ -11,7 +10,6 @@ export const navigation: NavLink[] = [
   { label: "Products", href: "/products" },
   { label: "Product Categories", href: "/products/categories" },
   { label: "Assembly", href: "/assembly" },
-  { label: "Industries", href: "/industries" },
   { label: "Services", href: "/services" },
   { label: "Brands", href: "/brands" },
   { label: "Downloads", href: "/downloads" },
@@ -25,25 +23,14 @@ export const desktopNavigation = [
   navigation[2],
   navigation[5],
   navigation[6],
-  navigation[7],
-  { label: "Resources", href: navigation[8].href },
-  navigation[10],
+  { label: "Resources", href: navigation[7].href },
+  navigation[9],
 ];
 
 export const resourceNavigation = [
   navigation[4],
   navigation[8],
   navigation[9],
-];
-
-export const industryMenuGroups = [
-  {
-    title: "By industry",
-    links: industries.map((industry) => ({
-      label: industry.name,
-      href: `/industries/${industry.slug}`,
-    })),
-  },
 ];
 
 export const productMenuGroups = [

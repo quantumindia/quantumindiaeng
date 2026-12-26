@@ -107,6 +107,27 @@ a {
   line-height: 1.12;
 }
 
+.premium-industry-title {
+  font-family: var(--qi-font-heading), Arial, sans-serif;
+  font-size: clamp(2.35rem, 4.8vw, 4.25rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.06;
+}
+
+.premium-industry-heading {
+  font-family: var(--qi-font-heading), Arial, sans-serif;
+  font-size: clamp(1.9rem, 3.2vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+.premium-industry-body {
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
 .button-primary,
 .button-light,
 .button-outline {

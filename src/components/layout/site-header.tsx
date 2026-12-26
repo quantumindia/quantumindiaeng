@@ -9,18 +9,16 @@ import type { NavLink } from "@/types/site";
 import { withPublicBasePath } from "@/lib/public-path";
 import {
   desktopNavigation,
-  industryMenuGroups,
   navigation,
   productMenuGroups,
   resourceNavigation,
 } from "@/data/navigation";
 
-type DropdownId = "products" | "industries" | "resources";
+type DropdownId = "products" | "resources";
 type NavigationGroup = { title: string; links: NavLink[] };
 
 const dropdownGroups: Record<DropdownId, NavigationGroup[]> = {
   products: productMenuGroups,
-  industries: industryMenuGroups,
   resources: [{ title: "Resources", links: resourceNavigation }],
 };
 
@@ -263,8 +261,6 @@ export function SiteHeader() {
     switch (label) {
       case "Products":
         return "products";
-      case "Industries":
-        return "industries";
       case "Resources":
         return "resources";
       default:
@@ -276,7 +272,7 @@ export function SiteHeader() {
     if (id === "resources") {
       return resourcesActive;
     }
-    return isActiveRoute(pathname, id === "products" ? "/products" : "/industries");
+    return isActiveRoute(pathname, "/products");
   };
 
   return (
@@ -293,9 +289,9 @@ export function SiteHeader() {
             alt="Quantum India Engineering — Steam Engineering & Process Automation"
             width={1580}
             height={380}
-            sizes="(max-width: 640px) 62vw, 210px"
+            sizes="(max-width: 640px) 68vw, 250px"
             priority
-            className="h-auto max-h-[54px] w-[clamp(170px,18vw,210px)] object-contain"
+            className="h-auto max-h-[68px] w-[clamp(210px,21vw,260px)] object-contain"
           />
         </Link>
 

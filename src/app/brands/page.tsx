@@ -146,22 +146,6 @@ export default function BrandsPage() {
                 </article>
               );
             })}
-            <article className="flex flex-col rounded-lg border border-dashed border-steel-300 bg-gradient-to-b from-navy-950/[0.03] to-white p-6 sm:p-8">
-              <p className="text-xs font-bold uppercase tracking-[0.12em] text-orange-600">
-                Distributor certificate
-              </p>
-              <div className="mt-5 flex min-h-[220px] items-center justify-center border border-steel-200 bg-paper px-6 text-center">
-                <div>
-                  <h3 className="text-lg font-bold text-navy-950">Certificate to be provided</h3>
-                  <p className="mt-2 text-sm leading-6 text-steel-500">
-                    Approved distributor certificate placeholder.
-                  </p>
-                </div>
-              </div>
-              <p className="mt-5 text-xs leading-5 text-steel-500">
-                No authorization or certificate claim is displayed until approved documentation is supplied.
-              </p>
-            </article>
           </div>
 
           <p className="mt-6 text-xs leading-5 text-steel-500">

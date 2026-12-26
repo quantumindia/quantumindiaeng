@@ -9,7 +9,6 @@ import {
 const navigationLinks = [
   { label: "About Us", href: "/about" },
   { label: "Products", href: "/products" },
-  { label: "Industries", href: "/industries" },
   { label: "Services", href: "/services" },
   { label: "Brands", href: "/brands" },
   { label: "Downloads", href: "/downloads" },

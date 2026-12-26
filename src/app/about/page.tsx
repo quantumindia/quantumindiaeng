@@ -1,202 +1,317 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { LightPageHero } from "@/components/common/page-hero";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { companyDetails } from "@/data/company";
-import { homeContent } from "@/data/home";
 import { services } from "@/data/pages";
-import {
-  getProductBrandHref,
-  getProductCategoryHref,
-  products,
-} from "@/data/products";
+import { withPublicBasePath } from "@/lib/public-path";
 
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Quantum India Engineering's steam engineering, flow control and process automation product support.",
+    "Learn about Quantum India Engineering, steam engineering, process support and flow-control solutions.",
 };
 
-const productCategories = Array.from(
-  new Set(products.map((product) => product.category)),
-).sort();
-const productBrands = Array.from(new Set(products.map((product) => product.brand)));
+const auditJourney = [
+  "Steam system audit",
+  "Leak and loss identification",
+  "Energy-saving opportunities",
+  "Condensate recovery",
+  "Preventive maintenance",
+  "Annual Maintenance Contract",
+];
+
+const workSteps = [
+  ["01", "Understand requirements", "Review the process duty, operating conditions and project priorities."],
+  ["02", "Technical review", "Assess application requirements and equipment suitability."],
+  ["03", "Select and coordinate", "Coordinate the product, specifications and supply information."],
+  ["04", "Support operations", "Assist with commissioning follow-up and technical requirements."],
+];
 
 export default function AboutPage() {
   return (
     <main>
-      <LightPageHero
-        eyebrow="About Quantum India Engineering"
-        title="Engineering support for flow control and steam systems."
-        description="Quantum India Engineering specializes in Steam Engineering & Process Automation, with product listings across industrial valves, steam-system equipment, positioners and related process products."
-        image={homeContent.heroImage}
-        imageAlt="Industrial process facility"
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
-      />
+      <section className="bg-white">
+        <div className="page-gutter mx-auto max-w-[1440px] pt-7 sm:pt-8">
+          <nav aria-label="Breadcrumb" className="text-xs text-steel-500">
+            <ol className="flex items-center gap-2">
+              <li>
+                <Link href="/" className="hover:text-orange-600">
+                  Home
+                </Link>
+              </li>
+              <li aria-hidden="true">
+                <ChevronRight size={13} />
+              </li>
+              <li aria-current="page" className="text-navy-950">
+                About Us
+              </li>
+            </ol>
+          </nav>
 
-      <section className="page-gutter py-12 sm:py-16">
-        <div className="mx-auto grid max-w-[1440px] gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
-          <div>
-            <span className="eyebrow">What we do</span>
-            <h2 className="section-title mt-4 text-navy-950">
-              Product knowledge, applied to the process.
-            </h2>
-            <p className="mt-5 text-sm leading-7 text-steel-700 sm:text-base">
-              We help industrial teams explore equipment options and discuss
-              product requirements in the context of their operating
-              conditions. Support is focused on selection assistance,
-              application guidance, technical coordination, product supply
-              enquiries and available documentation.
-            </p>
-            <Link
-              href="/services"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
-            >
-              View services <ArrowRight size={15} aria-hidden="true" />
-            </Link>
-          </div>
-
-          <div className="border border-steel-200 bg-paper p-5 sm:p-7">
-            <div className="flex flex-wrap items-end justify-between gap-3">
-              <div>
-                <span className="eyebrow">Product portfolio</span>
-                <h2 className="mt-3 text-xl font-bold text-navy-950">
-                  Current catalogue categories
-                </h2>
-              </div>
-              <Link
-                href="/products"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
-              >
-                Browse products <ArrowRight size={14} aria-hidden="true" />
-              </Link>
+          <div className="grid items-end gap-8 py-10 sm:py-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+            <div className="max-w-3xl">
+              <span className="eyebrow">About Quantum India Engineering</span>
+              <h1 className="mt-4 text-[clamp(2.25rem,4.6vw,4.25rem)] font-extrabold leading-[1.06] tracking-[-0.055em] text-navy-950">
+                Engineering support for steam and process systems.
+              </h1>
             </div>
-            <ul className="mt-5 flex flex-wrap gap-2">
-              {productCategories.map((category) => (
-                <li key={category}>
-                  <Link
-                    href={getProductCategoryHref(category)}
-                    className="inline-flex min-h-10 items-center border border-steel-200 bg-white px-3 text-xs font-semibold text-navy-950 transition-colors hover:border-orange-500"
-                  >
-                    {category}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <p className="max-w-xl text-sm leading-7 text-steel-700 lg:pb-2 sm:text-base sm:leading-8">
+              Quantum India Engineering helps industrial teams review steam,
+              valve and process requirements with a practical focus on reliability,
+              efficiency and application suitability.
+            </p>
           </div>
         </div>
       </section>
 
-      <section className="bg-paper py-12 sm:py-16">
-        <div className="page-gutter mx-auto max-w-[1440px]">
-          <div className="max-w-2xl">
-            <span className="eyebrow">Engineering capabilities</span>
-            <h2 className="section-title mt-4 text-navy-950">
-              Practical support for product decisions.
+      <section className="relative h-[320px] overflow-hidden sm:h-[400px] lg:h-[480px]">
+        <Image
+          src={withPublicBasePath("/images/site/process-plant.jpg")}
+          alt="Industrial process plant with piping and flow-control equipment"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-950/35 via-transparent to-navy-950/10" />
+      </section>
+
+      <section className="page-gutter py-14 sm:py-20">
+        <div className="mx-auto grid max-w-[1440px] gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
+          <div>
+            <span className="eyebrow">What we do</span>
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+              Practical product knowledge, applied to the process.
             </h2>
           </div>
-          <ul className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service) => (
-              <li key={service.id}>
-                <Link
-                  href={`/services#${service.id}`}
-                  className="group flex h-full min-h-[112px] flex-col justify-between border border-steel-200 bg-white p-5 transition-colors hover:border-orange-400"
+          <div className="grid gap-6 sm:grid-cols-2">
+            <p className="text-sm leading-7 text-steel-700 sm:text-base">
+              We work with industrial teams to understand process duties,
+              operating conditions and equipment requirements before coordinating
+              suitable valve and steam-system options.
+            </p>
+            <p className="text-sm leading-7 text-steel-700 sm:text-base">
+              Our support covers application review, technical coordination,
+              product supply enquiries and available product documentation —
+              keeping recommendations linked to the real operating requirement.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-navy-950 py-14 text-white sm:py-20">
+        <div className="page-gutter mx-auto max-w-[1440px]">
+          <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+            <div>
+              <span className="eyebrow text-orange-300">From Steam Audit to AMC</span>
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] sm:text-4xl">
+                Support across the steam-system lifecycle.
+              </h2>
+            </div>
+            <ol className="grid gap-3 sm:grid-cols-2">
+              {auditJourney.map((step, index) => (
+                <li
+                  key={step}
+                  className="flex min-h-16 items-center gap-4 border-t border-white/20 pt-4"
                 >
-                  <span className="text-sm font-bold text-navy-950">
-                    {service.title}
+                  <span className="text-xs font-extrabold text-orange-300">
+                    {String(index + 1).padStart(2, "0")}
                   </span>
-                  <span className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-steel-500 group-hover:text-orange-600">
-                    Learn more <ArrowRight size={14} aria-hidden="true" />
+                  <span className="text-sm font-semibold leading-6 text-white/90">
+                    {step}
                   </span>
-                </Link>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section className="page-gutter py-14 sm:py-20">
+        <div className="mx-auto max-w-[1440px]">
+          <div className="mb-8 max-w-2xl">
+            <span className="eyebrow">How we work</span>
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+              A clear four-step engineering process.
+            </h2>
+          </div>
+          <ol className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            {workSteps.map(([number, title, description]) => (
+              <li
+                key={number}
+                className="rounded-lg border border-steel-200 bg-white p-6"
+              >
+                <span className="text-xs font-extrabold text-orange-600">
+                  {number}
+                </span>
+                <h3 className="mt-4 text-base font-bold text-navy-950">
+                  {title}
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-steel-700">
+                  {description}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="bg-paper py-14 sm:py-20">
+        <div className="page-gutter mx-auto max-w-[1440px]">
+          <div className="mb-8 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+            <div className="max-w-2xl">
+              <span className="eyebrow">Engineering capabilities</span>
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+                Support shaped around the application.
+              </h2>
+            </div>
+            <Link
+              href="/services"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+            >
+              View all services <ArrowRight size={15} aria-hidden="true" />
+            </Link>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {services.map((service, index) => (
+              <li
+                key={service.id}
+                className="rounded-lg border border-steel-200 bg-white p-5 sm:p-6"
+              >
+                <span className="text-xs font-extrabold text-orange-600">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="mt-4 text-base font-bold text-navy-950">
+                  {service.title}
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-steel-700">
+                  {service.description}
+                </p>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <section className="page-gutter py-12 sm:py-16">
+      <section className="page-gutter py-14 sm:py-20">
         <div className="mx-auto max-w-[1440px]">
-          <div className="max-w-2xl">
-            <span className="eyebrow">Manufacturer portfolio</span>
-            <h2 className="section-title mt-4 text-navy-950">
-              Brands listed in the current catalogue.
-            </h2>
-            <p className="mt-4 text-sm leading-7 text-steel-700">
-              The product listings on this site include the manufacturers
-              shown below. Confirm the exact model, supply status and
-              supporting documents for each enquiry.
-            </p>
-          </div>
-          <ul className="mt-7 grid gap-4 sm:grid-cols-2">
-            {productBrands.map((brand) => {
-              const listedProducts = products.filter(
-                (product) => product.brand === brand,
-              );
-
-              return (
-                <li key={brand}>
-                  <Link
-                    href={getProductBrandHref(brand)}
-                    className="flex h-full items-center justify-between gap-4 border border-steel-200 bg-white p-5 transition-colors hover:border-orange-400 sm:p-6"
+          <div className="grid gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
+            <div>
+              <span className="eyebrow">ARI Armaturen</span>
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+                Industrial valve and steam-system products.
+              </h2>
+              <div className="mt-6 flex h-20 items-center rounded-lg border border-steel-200 bg-white px-6">
+                <Image
+                  src={withPublicBasePath("/partners/ari-logo.svg")}
+                  alt="ARI Armaturen"
+                  width={220}
+                  height={70}
+                  sizes="220px"
+                  className="h-14 w-auto object-contain"
+                />
+              </div>
+            </div>
+            <div>
+              <p className="text-sm leading-7 text-steel-700 sm:text-base sm:leading-8">
+                ARI Armaturen products cover control valves, steam traps,
+                safety valves, strainers and pressure-reducing valves for steam
+                and process applications. Selection depends on medium,
+                pressure, temperature, connection type and the required duty.
+              </p>
+              <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                {[
+                  "Steam traps",
+                  "Control valves",
+                  "Safety valves",
+                  "Strainers",
+                  "Pressure-reducing valves",
+                  "Process valve applications",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="border-t border-steel-200 pt-3 text-sm font-semibold text-navy-950"
                   >
-                    <span>
-                      <span className="block text-xs font-bold uppercase tracking-[0.1em] text-orange-600">
-                        Manufacturer
-                      </span>
-                      <span className="mt-2 block text-xl font-bold text-navy-950">
-                        {brand}
-                      </span>
-                      <span className="mt-1 block text-xs text-steel-500">
-                        {listedProducts.length} listed catalogue products
-                      </span>
-                    </span>
-                    <ArrowRight
-                      size={18}
-                      className="shrink-0 text-navy-950"
-                      aria-hidden="true"
-                    />
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-          <p className="mt-4 text-xs leading-5 text-steel-500">
-            Brand references identify product listings only and do not imply
-            a specific authorization or distributorship.
-          </p>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href="/brands"
+                className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              >
+                View the ARI product portfolio
+                <ArrowRight size={15} aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section className="bg-paper py-12 sm:py-16">
+      <section className="bg-paper py-14 sm:py-20">
         <div className="page-gutter mx-auto max-w-[1440px]">
-          <div className="flex flex-col gap-6 border border-steel-200 bg-white p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+          <div className="mb-8 max-w-2xl">
+            <span className="eyebrow">Rotex product support</span>
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+              Three essentials for confident product support.
+            </h2>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {[
+              [
+                "01",
+                "Genuine Products",
+                "Confirm the exact model, series and supporting product documentation for every supply requirement.",
+              ],
+              [
+                "02",
+                "Valid Warranty",
+                "Warranty coverage and commercial terms are confirmed against the applicable product supply arrangement.",
+              ],
+              [
+                "03",
+                "Engineering Support",
+                "Technical coordination helps clarify selection, interface and application requirements before purchase.",
+              ],
+            ].map(([number, title, description]) => (
+              <article
+                key={title}
+                className="rounded-lg border border-steel-200 bg-white p-6 sm:p-8"
+              >
+                <span className="text-xs font-extrabold text-orange-600">
+                  {number}
+                </span>
+                <h3 className="mt-4 text-lg font-bold text-navy-950">
+                  {title}
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-steel-700">
+                  {description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="page-gutter py-14 sm:py-20">
+        <div className="mx-auto max-w-[1440px]">
+          <div className="flex flex-col gap-6 rounded-lg border border-steel-200 bg-white p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
               <span className="eyebrow">Contact</span>
               <h2 className="mt-3 text-2xl font-bold text-navy-950">
-                Discuss a product or application requirement.
+                Discuss a steam or process application.
               </h2>
               <p className="mt-3 text-sm leading-6 text-steel-700">
-                Contact {companyDetails.name} to share your process details and
-                enquiry.
+                Contact {companyDetails.name} through the team page or direct
+                phone and email details.
               </p>
-              <div className="mt-4 flex flex-col gap-2 text-sm font-semibold text-navy-950 sm:flex-row sm:gap-5">
-                <a
-                  href={`tel:${companyDetails.phone.replace(/\s/g, "")}`}
-                  className="hover:text-orange-600"
-                >
-                  {companyDetails.phone}
-                </a>
-                <a
-                  href={`mailto:${companyDetails.email}`}
-                  className="hover:text-orange-600"
-                >
-                  {companyDetails.email}
-                </a>
-              </div>
             </div>
-            <Link href="/contact#enquiry" className="button-primary shrink-0">
-              Make an enquiry <ArrowUpRight size={15} aria-hidden="true" />
+            <Link
+              href="/contact#enquiry"
+              className="button-primary shrink-0"
+            >
+              Make an enquiry <ArrowRight size={15} aria-hidden="true" />
             </Link>
           </div>
         </div>

@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ChevronRight } from "lucide-react";
 import { notFound } from "next/navigation";
-import { LightPageHero } from "@/components/common/page-hero";
 import { getIndustryBySlug, industries } from "@/data/industries";
-import { homeContent } from "@/data/home";
 import { services } from "@/data/pages";
 import { products } from "@/data/products";
 
@@ -45,62 +44,95 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
 
   return (
     <main>
-      <LightPageHero
-        eyebrow="Industry applications"
-        title={industry.name}
-        description={industry.description}
-        image={industry.image}
-        imageAlt={`${industry.name} industry`}
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Industries", href: "/industries" },
-          { label: industry.name },
-        ]}
-      />
+      <section className="bg-white">
+        <div className="page-gutter mx-auto max-w-[1440px] pt-7 sm:pt-8">
+          <nav aria-label="Breadcrumb" className="text-xs text-steel-500">
+            <ol className="flex items-center gap-2">
+              <li>
+                <Link href="/" className="hover:text-orange-600">
+                  Home
+                </Link>
+              </li>
+              <li aria-hidden="true">
+                <ChevronRight size={13} />
+              </li>
+              <li>
+                <Link href="/industries" className="hover:text-orange-600">
+                  Industries
+                </Link>
+              </li>
+              <li aria-hidden="true">
+                <ChevronRight size={13} />
+              </li>
+              <li aria-current="page" className="text-navy-950">
+                {industry.name}
+              </li>
+            </ol>
+          </nav>
 
-      <section className="bg-paper py-12 sm:py-16">
-        <div className="page-gutter mx-auto grid max-w-[1440px] gap-8 lg:grid-cols-[1fr_1fr] lg:gap-14">
-          <div>
-            <span className="eyebrow">Process applications</span>
-            <h2 className="section-title mt-4 text-navy-950">
-              Applications listed for this industry.
-            </h2>
-            <ul className="mt-6 divide-y divide-steel-200 border-y border-steel-200 bg-white">
-              {industry.applications.map((application) => (
-                <li
-                  key={application}
-                  className="flex items-start gap-3 px-4 py-3 text-sm leading-6 text-steel-700"
-                >
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
-                  {application}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-4 text-xs leading-5 text-steel-500">
-              Applications are drawn from the existing industry data; confirm
-              equipment suitability against the project requirements.
+          <div className="grid items-end gap-8 py-10 sm:py-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+            <div>
+              <span className="eyebrow">Industry applications</span>
+              <h1 className="premium-industry-title mt-4 text-navy-950">
+                {industry.name}
+              </h1>
+            </div>
+            <p className="premium-industry-body max-w-xl text-steel-700">
+              {industry.description}
             </p>
           </div>
+        </div>
+      </section>
 
+      <section className="relative h-[320px] overflow-hidden sm:h-[400px] lg:h-[480px]">
+        <Image
+          src={industry.image}
+          alt={`${industry.name} industrial application`}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-950/25 via-transparent to-navy-950/10" />
+      </section>
+
+      <section className="page-gutter py-14 sm:py-20">
+        <div className="mx-auto grid max-w-[1440px] gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
           <div>
-            <span className="eyebrow">Engineering support</span>
-            <h2 className="section-title mt-4 text-navy-950">
-              Support available for product enquiries.
+            <span className="eyebrow">Industry overview</span>
+            <h2 className="premium-industry-heading mt-4 text-navy-950">
+              Built around the operating environment.
             </h2>
-            <p className="mt-4 text-sm leading-7 text-steel-700">
-              Quantum India Engineering can discuss product selection,
-              application requirements, technical coordination, product
-              supply and available documentation.
+          </div>
+          <div>
+            <p className="premium-industry-body text-steel-700">
+              {industry.overview}
             </p>
-            <ul className="mt-5 flex flex-wrap gap-2">
-              {services.map((service) => (
-                <li key={service.id}>
-                  <Link
-                    href={`/services#${service.id}`}
-                    className="inline-flex min-h-10 items-center border border-steel-200 bg-white px-3 text-xs font-semibold text-navy-950 transition-colors hover:border-orange-500"
-                  >
-                    {service.title}
-                  </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-navy-950 py-14 text-white sm:py-20">
+        <div className="page-gutter mx-auto max-w-[1440px]">
+          <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
+            <div>
+              <span className="eyebrow text-orange-300">Typical challenges</span>
+              <h2 className="premium-industry-heading mt-4 text-white">
+                Conditions that shape product selection.
+              </h2>
+            </div>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {industry.challenges.map((challenge, index) => (
+                <li
+                  key={challenge}
+                  className="flex min-h-20 items-start gap-4 border-t border-white/20 pt-4"
+                >
+                  <span className="text-xs font-extrabold text-orange-300">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="text-sm leading-7 text-white/90">
+                    {challenge}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -108,17 +140,62 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
         </div>
       </section>
 
-      <section className="page-gutter py-12 sm:py-16">
+      <section className="page-gutter py-14 sm:py-20">
         <div className="mx-auto max-w-[1440px]">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div className="mb-8 max-w-2xl">
+            <span className="eyebrow">Solution areas</span>
+            <h2 className="premium-industry-heading mt-4 text-navy-950">
+              Equipment focus for this industry.
+            </h2>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {industry.solutionAreas.map((area, index) => (
+              <article
+                key={area.title}
+                className="rounded-lg border border-steel-200 bg-white p-6 sm:p-8"
+              >
+                <span className="text-xs font-extrabold text-orange-600">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="mt-4 text-lg font-bold text-navy-950">
+                  {area.title}
+                </h3>
+                <p className="premium-industry-body mt-2 text-steel-700">
+                  {area.description}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-10 border-t border-steel-200 pt-8">
+            <span className="text-xs font-bold uppercase tracking-[0.12em] text-steel-500">
+              Typical applications
+            </span>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {industry.applications.map((application) => (
+                <li
+                  key={application}
+                  className="rounded-md border border-steel-200 bg-paper px-4 py-2 text-sm font-semibold text-navy-950"
+                >
+                  {application}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-paper py-14 sm:py-20">
+        <div className="page-gutter mx-auto max-w-[1440px]">
+          <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div className="max-w-2xl">
               <span className="eyebrow">Product catalogue</span>
-              <h2 className="section-title mt-4 text-navy-950">
+              <h2 className="premium-industry-heading mt-4 text-navy-950">
                 Products listed for {industry.name}.
               </h2>
               <p className="mt-4 text-sm leading-7 text-steel-700">
-                These product records include this industry in their existing
-                catalogue application data.
+                These catalogue records include this industry in their existing
+                application data.
               </p>
             </div>
             <Link
@@ -130,12 +207,12 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
           </div>
 
           {relevantProducts.length > 0 ? (
-            <ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {relevantProducts.slice(0, 3).map((product) => (
+            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {relevantProducts.slice(0, 6).map((product) => (
                 <li key={product.slug}>
                   <Link
                     href={`/products/${product.slug}`}
-                    className="group flex h-full flex-col border border-steel-200 bg-white p-5 transition-colors hover:border-orange-400"
+                    className="group flex h-full flex-col rounded-lg border border-steel-200 bg-white p-5 transition-colors hover:border-orange-400"
                   >
                     <span className="text-xs font-bold uppercase tracking-[0.1em] text-orange-600">
                       {product.brand} · {product.category}
@@ -154,25 +231,25 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
               ))}
             </ul>
           ) : (
-            <p className="mt-6 border border-steel-200 bg-paper p-5 text-sm text-steel-700">
+            <p className="rounded-lg border border-steel-200 bg-white p-5 text-sm text-steel-700">
               No catalogue products are currently tagged for this industry.
-              Contact our team to discuss your application.
+              Discuss the application requirements with our team.
             </p>
           )}
         </div>
       </section>
 
-      <section className="bg-paper py-12 sm:py-16">
-        <div className="page-gutter mx-auto max-w-[1440px]">
-          <div className="flex flex-col gap-5 border border-steel-200 bg-white p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+      <section className="page-gutter py-14 sm:py-20">
+        <div className="mx-auto max-w-[1440px]">
+          <div className="flex flex-col gap-6 rounded-lg border border-steel-200 bg-gradient-to-r from-navy-950/[0.06] to-navy-950/[0.02] p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
-              <span className="eyebrow">Enquiry</span>
+              <span className="eyebrow">Industry enquiry</span>
               <h2 className="mt-3 text-2xl font-bold text-navy-950">
                 Discuss your {industry.name.toLowerCase()} application.
               </h2>
               <p className="mt-3 text-sm leading-6 text-steel-700">
-                Share the operating conditions and product requirements with
-                our team.
+                Share the operating conditions, equipment duty and product
+                requirements with our team.
               </p>
             </div>
             <Link href={enquiryHref} className="button-primary shrink-0">

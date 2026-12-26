@@ -151,22 +151,6 @@ export function ServicesSection() {
               </Link>
             );
           })}
-          <article className="flex flex-col border border-dashed border-steel-300 bg-white p-6 sm:p-8">
-            <p className="text-[0.65rem] font-bold uppercase tracking-[0.12em] text-orange-600">
-              Distributor certificate
-            </p>
-            <div className="mt-5 flex min-h-[220px] items-center justify-center border border-steel-200 bg-paper px-6 text-center">
-              <div>
-                <p className="text-lg font-bold text-navy-950">Certificate to be provided</p>
-                <p className="mt-2 text-sm leading-6 text-steel-500">
-                  Approved ARI Armaturen distributor certificate placeholder.
-                </p>
-              </div>
-            </div>
-            <p className="mt-5 text-xs leading-5 text-steel-500">
-              No certificate or authorization claim is displayed until the client supplies approved documentation.
-            </p>
-          </article>
         </div>
       </div>
     </section>
