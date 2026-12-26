@@ -295,7 +295,7 @@ export function SiteHeader() {
             height={380}
             sizes="(max-width: 640px) 62vw, 210px"
             priority
-            className="h-auto max-h-[54px] w-[clamp(170px,18vw,210px)] object-contain"
+            className="h-auto max-h-[64px] w-[clamp(190px,22vw,260px)] object-contain"
           />
         </Link>
 
