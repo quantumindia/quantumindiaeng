@@ -149,16 +149,16 @@ export function ProductSections() {
                   <p className="mt-2 min-h-12 text-sm leading-6 text-steel-700">
                     {product.summary}
                   </p>
-                  <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-steel-100 pt-4">
+                  <div className="mt-auto grid grid-cols-[1fr_auto] items-center gap-3 border-t border-steel-100 pt-4">
                     <Link
                       href={product.href}
-                      className="inline-flex items-center gap-2 text-xs font-bold text-navy-950 hover:text-orange-600"
+                      className="inline-flex min-h-8 items-center gap-2 whitespace-nowrap text-xs font-bold text-navy-950 hover:text-orange-600"
                     >
                       View Product <ArrowRight size={14} aria-hidden="true" />
                     </Link>
                     <Link
                       href={getProductEnquiryHref(product)}
-                      className="text-xs font-bold text-orange-600 hover:text-navy-950"
+                      className="inline-flex min-h-8 items-center justify-end gap-2 whitespace-nowrap text-xs font-bold text-orange-600 hover:text-navy-950"
                     >
                       Request Quote <ArrowUpRight size={14} aria-hidden="true" />
                     </Link>
