@@ -59,7 +59,7 @@ export function PageHero({
 
         <div className="max-w-3xl">
           <span className="eyebrow text-orange-300">{eyebrow}</span>
-          <h1 className="mt-4 text-[clamp(2.25rem,4vw,3rem)] font-extrabold leading-[1.12] tracking-[-0.045em]">
+          <h1 className="mt-4 text-[clamp(2.25rem,4vw,3rem)] font-semibold leading-[1.12] tracking-[-0.045em]">
             {title}
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-white/75 sm:text-base sm:leading-7">

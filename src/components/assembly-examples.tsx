@@ -158,10 +158,10 @@ export function AssemblyExamples() {
 
         <article className="grid gap-8 border border-steel-200 bg-white p-5 sm:p-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.12em] text-orange-600">
+            <p className="text-xs font-semibold uppercase tracking-[0.12em] text-orange-600">
               {example.kicker}
             </p>
-            <h3 className="mt-3 text-2xl font-extrabold leading-tight tracking-tight text-navy-950 sm:text-3xl">
+            <h3 className="mt-3 text-2xl font-semibold leading-tight tracking-tight text-navy-950 sm:text-3xl">
               {example.title}
             </h3>
             <p className="mt-4 text-sm leading-7 text-steel-700">
@@ -173,7 +173,7 @@ export function AssemblyExamples() {
               </p>
             ) : null}
 
-            <h4 className="mt-7 text-xs font-bold uppercase tracking-[0.1em] text-steel-500">
+            <h4 className="mt-7 text-xs font-semibold uppercase tracking-[0.1em] text-steel-500">
               Assembled &amp; Tested
             </h4>
             <ul className="mt-4 space-y-3">
@@ -190,7 +190,7 @@ export function AssemblyExamples() {
             </ul>
 
             <div className="mt-8 border-t border-steel-100 pt-5">
-              <h4 className="text-xs font-bold uppercase tracking-[0.1em] text-steel-500">
+              <h4 className="text-xs font-semibold uppercase tracking-[0.1em] text-steel-500">
                 The Product Behind This Assembly
               </h4>
               <div className="mt-3 grid gap-3">
@@ -198,7 +198,7 @@ export function AssemblyExamples() {
                   <Link
                     key={product.slug}
                     href={`/products/${product.slug}`}
-                    className="group flex items-center gap-4 rounded-md border border-steel-200 bg-white p-3 text-sm font-bold text-navy-950 hover:border-orange-500"
+                    className="group flex items-center gap-4 rounded-md border border-steel-200 bg-white p-3 text-sm font-semibold text-navy-950 hover:border-orange-500"
                   >
                     <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-sm bg-paper">
                       <Image
@@ -215,7 +215,7 @@ export function AssemblyExamples() {
                         {product.category}
                       </span>
                     </span>
-                    <span className="text-xs font-bold text-navy-950 group-hover:text-orange-600">
+                    <span className="text-xs font-semibold text-navy-950 group-hover:text-orange-600">
                       View <ArrowRight size={14} className="inline" aria-hidden="true" />
                     </span>
                   </Link>

@@ -10,7 +10,7 @@
   --qi-text: #202b35;
   --qi-muted: #78838c;
   --qi-border: #e5e9ed;
-  --qi-font-heading: var(--font-manrope);
+  --qi-font-heading: var(--font-montserrat);
   --qi-font-body: var(--font-inter);
   --page-gutter: clamp(1.25rem, 5vw, 5.5rem);
 }
@@ -86,7 +86,7 @@ a {
   gap: 0.65rem;
   color: var(--qi-orange);
   font-size: 0.7rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.16em;
   line-height: 1.4;
   text-transform: uppercase;
@@ -102,7 +102,7 @@ a {
 .section-title {
   font-family: var(--qi-font-heading), Arial, sans-serif;
   font-size: clamp(2rem, 3.2vw, 3rem);
-  font-weight: 750;
+  font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 1.12;
 }
@@ -110,7 +110,7 @@ a {
 .premium-industry-title {
   font-family: var(--qi-font-heading), Arial, sans-serif;
   font-size: clamp(2.35rem, 4.8vw, 4.25rem);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.055em;
   line-height: 1.06;
 }
@@ -118,7 +118,7 @@ a {
 .premium-industry-heading {
   font-family: var(--qi-font-heading), Arial, sans-serif;
   font-size: clamp(1.9rem, 3.2vw, 3rem);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 1.12;
 }
@@ -138,7 +138,7 @@ a {
   gap: 0.75rem;
   padding: 0.8rem 1.2rem;
   font-size: 0.78rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.04em;
   transition:
     background-color 180ms ease,
@@ -281,7 +281,7 @@ a {
   margin-bottom: 0.75rem;
   color: var(--qi-muted);
   font-size: 0.65rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }

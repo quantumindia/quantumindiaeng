@@ -58,11 +58,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
       <article className="page-gutter mx-auto max-w-[1440px] py-8 sm:py-12">
         <header className="mx-auto max-w-3xl">
-          <p className="text-xs font-bold uppercase tracking-[0.12em] text-orange-600">
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-orange-600">
             {article.category} <span className="px-1 text-steel-300">/</span>{" "}
             <time>{article.date}</time>
           </p>
-          <h1 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-5xl">
+          <h1 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-5xl">
             {article.title}
           </h1>
           <p className="mt-5 text-base leading-7 text-steel-700">
@@ -78,7 +78,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           ))}
           <section className="mt-10 flex flex-col justify-between gap-5 border border-steel-200 bg-paper p-5 sm:flex-row sm:items-center sm:p-6">
             <div>
-              <h2 className="font-bold text-navy-950">
+              <h2 className="font-semibold text-navy-950">
                 Need help with a product or application?
               </h2>
               <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -95,7 +95,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           <div className="mt-7 border-t border-steel-200 pt-5">
             <Link
               href="/blog"
-              className="inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
             >
               <ArrowLeft size={15} aria-hidden="true" />
               All articles

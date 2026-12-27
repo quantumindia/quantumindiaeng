@@ -24,7 +24,7 @@ export default function IndustriesPage() {
           </nav>
           <div className="max-w-3xl py-10 sm:py-12">
             <span className="eyebrow">Industries</span>
-            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-extrabold leading-[1.12] tracking-[-0.045em] text-navy-950">
+            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.045em] text-navy-950">
               Product support for process and utility applications.
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-steel-700 sm:text-lg sm:leading-8">
@@ -66,13 +66,13 @@ export default function IndustriesPage() {
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-5">
-                    <h3 className="text-lg font-bold text-navy-950">
+                    <h3 className="text-lg font-semibold text-navy-950">
                       {industry.name}
                     </h3>
                     <p className="mt-2 flex-1 text-sm leading-6 text-steel-700">
                       {industry.description}
                     </p>
-                    <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold text-navy-950 group-hover:text-orange-600">
+                    <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-navy-950 group-hover:text-orange-600">
                       Explore applications{" "}
                       <ArrowRight size={14} aria-hidden="true" />
                     </span>
@@ -89,7 +89,7 @@ export default function IndustriesPage() {
           <div className="flex flex-col gap-5 rounded-lg border border-steel-200 bg-gradient-to-r from-navy-950/[0.06] to-navy-950/[0.02] p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
               <span className="eyebrow">Application enquiry</span>
-              <h2 className="mt-3 text-2xl font-bold text-navy-950">
+              <h2 className="mt-3 text-2xl font-semibold text-navy-950">
                 Have a process requirement to discuss?
               </h2>
               <p className="mt-3 text-sm leading-6 text-steel-700">

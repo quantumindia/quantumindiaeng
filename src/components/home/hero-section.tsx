@@ -19,7 +19,7 @@ export function HeroSection() {
         <div className="grid min-h-[560px] items-center py-16 sm:min-h-[620px] sm:py-20 lg:min-h-[660px]">
           <div className="max-w-[680px]">
             <span className="eyebrow text-orange-300">Steam engineering &amp; process automation</span>
-            <h1 className="mt-5 text-[clamp(2.8rem,6vw,5.2rem)] font-extrabold leading-[1.02] tracking-[-0.055em] text-white">
+            <h1 className="mt-5 text-[clamp(2.8rem,6vw,5.2rem)] font-semibold leading-[1.02] tracking-[-0.055em] text-white">
               Complete Steam &amp; Process Solutions.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
@@ -42,7 +42,7 @@ export function HeroSection() {
             ["Technical support", "Product coordination"],
           ].map(([title, detail]) => (
             <div key={title} className="border-b border-white/20 px-0 py-5 sm:border-b-0 sm:border-r sm:px-7 sm:first:pl-0 sm:last:border-r-0 sm:last:pr-0">
-              <p className="text-lg font-bold text-white">{title}</p>
+              <p className="text-lg font-semibold text-white">{title}</p>
               <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-white/60">{detail}</p>
             </div>
           ))}

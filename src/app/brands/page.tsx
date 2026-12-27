@@ -34,7 +34,7 @@ export default function BrandsPage() {
           </nav>
           <div className="max-w-3xl py-10 sm:py-12">
             <span className="eyebrow">Manufacturer portfolio</span>
-            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-extrabold leading-[1.12] tracking-[-0.045em] text-navy-950">
+            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.045em] text-navy-950">
               Product ranges from ARI Armaturen.
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-steel-700 sm:text-lg sm:leading-8">
@@ -83,10 +83,10 @@ export default function BrandsPage() {
                       className="h-14 w-auto object-contain"
                     />
                   </div>
-                  <p className="text-xs font-bold uppercase tracking-[0.12em] text-orange-600">
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-orange-600">
                     Manufacturer
                   </p>
-                  <h3 className="mt-3 text-2xl font-extrabold tracking-tight text-navy-950">
+                  <h3 className="mt-3 text-2xl font-semibold tracking-tight text-navy-950">
                     {brand}
                   </h3>
                   <p className="mt-3 text-sm leading-7 text-steel-700">
@@ -107,7 +107,7 @@ export default function BrandsPage() {
                   </div>
 
                   <div className="mt-6">
-                    <h4 className="text-xs font-bold uppercase tracking-[0.1em] text-steel-500">
+                    <h4 className="text-xs font-semibold uppercase tracking-[0.1em] text-steel-500">
                       Products in this catalogue
                     </h4>
                     <ul className="mt-2 divide-y divide-steel-100 border-y border-steel-100">
@@ -138,7 +138,7 @@ export default function BrandsPage() {
 
                   <Link
                     href={getProductBrandHref(brand)}
-                    className="mt-6 inline-flex items-center gap-2 border-t border-steel-100 pt-5 text-sm font-bold text-navy-950 hover:text-orange-600"
+                    className="mt-6 inline-flex items-center gap-2 border-t border-steel-100 pt-5 text-sm font-semibold text-navy-950 hover:text-orange-600"
                   >
                     Browse all {brandProducts.length} {brand} products{" "}
                     <ArrowRight size={15} aria-hidden="true" />

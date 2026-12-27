@@ -65,7 +65,7 @@ export function AdvantageSection() {
           </p>
           <Link
             href="/about"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+            className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
           >
             About Quantum India Engineering
             <ArrowRight size={15} aria-hidden="true" />
@@ -82,7 +82,7 @@ export function AdvantageSection() {
                 className="text-orange-600"
                 aria-hidden="true"
               />
-              <h3 className="mt-5 text-base font-bold text-navy-950">{title}</h3>
+              <h3 className="mt-5 text-base font-semibold text-navy-950">{title}</h3>
               <p className="mt-2 text-sm leading-6 text-steel-700">
                 {description}
               </p>
@@ -114,7 +114,7 @@ export function ServicesSection() {
           </div>
           <Link
             href="/services"
-            className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+            className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
           >
             View all services <ArrowRight size={16} aria-hidden="true" />
           </Link>
@@ -130,7 +130,7 @@ export function ServicesSection() {
                 className="group min-h-[220px] border border-steel-200 bg-white p-5 transition-shadow hover:shadow-md sm:p-6"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-orange-600">
+                  <span className="text-xs font-semibold text-orange-600">
                     {service.number}
                   </span>
                   <Icon
@@ -139,13 +139,13 @@ export function ServicesSection() {
                     aria-hidden="true"
                   />
                 </div>
-                <h3 className="mt-5 text-base font-bold text-navy-950">
+                <h3 className="mt-5 text-base font-semibold text-navy-950">
                   {service.title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-steel-700">
                   {service.description}
                 </p>
-                <span className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-navy-950 group-hover:text-orange-600">
+                <span className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-navy-950 group-hover:text-orange-600">
                   Learn more <ArrowRight size={14} aria-hidden="true" />
                 </span>
               </Link>
@@ -175,7 +175,7 @@ export function PartnerSection() {
           </div>
           <Link
             href="/brands"
-            className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+            className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
           >
             Manufacturer details <ArrowRight size={16} aria-hidden="true" />
           </Link>
@@ -206,10 +206,10 @@ export function PartnerSection() {
                     className="h-14 w-auto object-contain"
                   />
                 </div>
-                <p className="text-[0.65rem] font-bold uppercase tracking-[0.12em] text-orange-600">
+                <p className="text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-orange-600">
                   {brandProducts.length} listed products
                 </p>
-                <h3 className="mt-3 text-2xl font-extrabold tracking-tight text-navy-950">
+                <h3 className="mt-3 text-2xl font-semibold tracking-tight text-navy-950">
                   {brand}
                 </h3>
                 <p className="mt-3 max-w-xl text-sm leading-6 text-steel-700">
@@ -227,7 +227,7 @@ export function PartnerSection() {
                 </div>
                 <Link
                   href={getProductBrandHref(brand)}
-                  className="mt-6 inline-flex items-center gap-2 border-t border-steel-100 pt-5 text-sm font-bold text-navy-950 hover:text-orange-600"
+                  className="mt-6 inline-flex items-center gap-2 border-t border-steel-100 pt-5 text-sm font-semibold text-navy-950 hover:text-orange-600"
                 >
                   Explore {brand} products <ArrowRight size={15} aria-hidden="true" />
                 </Link>

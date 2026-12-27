@@ -33,7 +33,7 @@ export default function ContactPage() {
           </nav>
           <div className="max-w-3xl py-10 sm:py-12">
             <span className="eyebrow">Contact Quantum India Engineering</span>
-            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-extrabold leading-[1.12] tracking-[-0.045em] text-navy-950">
+            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.045em] text-navy-950">
               Tell us about your application.
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-steel-700 sm:text-lg sm:leading-8">
@@ -57,7 +57,7 @@ export default function ContactPage() {
               discussion can be.
             </p>
             <div className="mt-7 border-t border-steel-200 pt-5">
-              <h3 className="text-sm font-bold text-navy-950">
+              <h3 className="text-sm font-semibold text-navy-950">
                 {companyDetails.name}
               </h3>
               <p className="mt-1 text-sm font-semibold text-steel-700">
@@ -84,7 +84,7 @@ export default function ContactPage() {
                   WhatsApp
                 </a>
               </address>
-              <a href={mapHref} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600">
+              <a href={mapHref} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600">
                 Open in Google Maps <ArrowUpRight size={15} />
               </a>
             </div>
@@ -101,7 +101,7 @@ export default function ContactPage() {
           </div>
 
           <div id="enquiry" className="border border-steel-200 bg-paper p-5 sm:p-8">
-            <h2 className="text-xl font-bold text-navy-950">Request a quote</h2>
+            <h2 className="text-xl font-semibold text-navy-950">Request a quote</h2>
             <p className="mt-2 text-sm text-steel-700">
               Required fields are marked with an asterisk.
             </p>

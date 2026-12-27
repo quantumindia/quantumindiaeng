@@ -36,7 +36,7 @@ export function IntroSection() {
 
             <div className="mt-7 grid gap-4 border-y border-steel-200 py-5 sm:grid-cols-2">
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-[0.1em] text-steel-500">
+                <h3 className="text-xs font-semibold uppercase tracking-[0.1em] text-steel-500">
                   Specialization
                 </h3>
                 <p className="mt-2 text-sm font-semibold text-navy-950">
@@ -44,7 +44,7 @@ export function IntroSection() {
                 </p>
               </div>
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-[0.1em] text-steel-500">
+                <h3 className="text-xs font-semibold uppercase tracking-[0.1em] text-steel-500">
                   Location
                 </h3>
                 <p className="mt-2 text-sm font-semibold text-navy-950">
@@ -54,7 +54,7 @@ export function IntroSection() {
             </div>
             <Link
               href="/about"
-              className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
             >
               About our company <ArrowUpRight size={16} aria-hidden="true" />
             </Link>

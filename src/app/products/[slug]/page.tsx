@@ -169,7 +169,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
         </div>
 
         <div className="flex flex-col justify-center lg:py-5">
-          <div className="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-[0.12em]">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em]">
             <Link
               href={getProductBrandHref(product.brand)}
               className="text-orange-600 hover:text-navy-950"
@@ -186,10 +186,10 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               {product.category}
             </Link>
           </div>
-          <p className="mt-5 text-xs font-bold uppercase tracking-[0.12em] text-steel-500">
+          <p className="mt-5 text-xs font-semibold uppercase tracking-[0.12em] text-steel-500">
             Product name / model series
           </p>
-          <h1 className="mt-2 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+          <h1 className="mt-2 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
             {product.name}
           </h1>
           {modelNumber !== product.name && (
@@ -278,13 +278,13 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   <tr>
                     <th
                       scope="col"
-                      className="w-[38%] px-4 py-3 text-xs font-bold uppercase tracking-[0.08em] sm:px-5"
+                      className="w-[38%] px-4 py-3 text-xs font-semibold uppercase tracking-[0.08em] sm:px-5"
                     >
                       Specification
                     </th>
                     <th
                       scope="col"
-                      className="px-4 py-3 text-xs font-bold uppercase tracking-[0.08em] sm:px-5"
+                      className="px-4 py-3 text-xs font-semibold uppercase tracking-[0.08em] sm:px-5"
                     >
                       Catalogue value
                     </th>
@@ -383,10 +383,10 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               <FileText size={19} aria-hidden="true" />
             </span>
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.1em] text-orange-600">
+              <p className="text-xs font-semibold uppercase tracking-[0.1em] text-orange-600">
                 Downloads
               </p>
-              <h2 className="mt-2 text-xl font-bold text-navy-950">
+              <h2 className="mt-2 text-xl font-semibold text-navy-950">
                 Product documentation
               </h2>
               <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -421,7 +421,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               </div>
               <Link
                 href="/products"
-                className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+                className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
               >
                 All products <ArrowRight size={15} aria-hidden="true" />
               </Link>

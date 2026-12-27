@@ -127,7 +127,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
                   key={challenge}
                   className="flex min-h-20 items-start gap-4 border-t border-white/20 pt-4"
                 >
-                  <span className="text-xs font-extrabold text-orange-300">
+                  <span className="text-xs font-semibold text-orange-300">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <span className="text-sm leading-7 text-white/90">
@@ -154,10 +154,10 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
                 key={area.title}
                 className="rounded-lg border border-steel-200 bg-white p-6 sm:p-8"
               >
-                <span className="text-xs font-extrabold text-orange-600">
+                <span className="text-xs font-semibold text-orange-600">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-4 text-lg font-bold text-navy-950">
+                <h3 className="mt-4 text-lg font-semibold text-navy-950">
                   {area.title}
                 </h3>
                 <p className="premium-industry-body mt-2 text-steel-700">
@@ -168,7 +168,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
           </div>
 
           <div className="mt-10 border-t border-steel-200 pt-8">
-            <span className="text-xs font-bold uppercase tracking-[0.12em] text-steel-500">
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-steel-500">
               Typical applications
             </span>
             <ul className="mt-4 flex flex-wrap gap-2">
@@ -200,7 +200,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
             </div>
             <Link
               href="/products"
-              className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
             >
               Browse all products <ArrowRight size={15} aria-hidden="true" />
             </Link>
@@ -214,16 +214,16 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
                     href={`/products/${product.slug}`}
                     className="group flex h-full flex-col rounded-lg border border-steel-200 bg-white p-5 transition-colors hover:border-orange-400"
                   >
-                    <span className="text-xs font-bold uppercase tracking-[0.1em] text-orange-600">
+                    <span className="text-xs font-semibold uppercase tracking-[0.1em] text-orange-600">
                       {product.brand} · {product.category}
                     </span>
-                    <h3 className="mt-3 text-lg font-bold text-navy-950">
+                    <h3 className="mt-3 text-lg font-semibold text-navy-950">
                       {product.name}
                     </h3>
                     <p className="mt-2 flex-1 text-sm leading-6 text-steel-700">
                       {product.summary}
                     </p>
-                    <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold text-navy-950 group-hover:text-orange-600">
+                    <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-navy-950 group-hover:text-orange-600">
                       View product <ArrowRight size={14} aria-hidden="true" />
                     </span>
                   </Link>
@@ -244,7 +244,7 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
           <div className="flex flex-col gap-6 rounded-lg border border-steel-200 bg-gradient-to-r from-navy-950/[0.06] to-navy-950/[0.02] p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
               <span className="eyebrow">Industry enquiry</span>
-              <h2 className="mt-3 text-2xl font-bold text-navy-950">
+              <h2 className="mt-3 text-2xl font-semibold text-navy-950">
                 Discuss your {industry.name.toLowerCase()} application.
               </h2>
               <p className="mt-3 text-sm leading-6 text-steel-700">

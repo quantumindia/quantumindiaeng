@@ -117,7 +117,7 @@ function FilterControls({
 }: FilterControlsProps) {
   return (
     <div className="space-y-5">
-      <h2 className="text-base font-bold text-navy-950">Refine products</h2>
+      <h2 className="text-base font-semibold text-navy-950">Refine products</h2>
       {filterFields.map((field) => (
         <FilterDropdown
           key={field.key}
@@ -250,7 +250,7 @@ export function ProductCatalogue() {
           <div className="mb-3 flex items-center justify-between gap-4">
             <h2
               id="brand-filter-label"
-              className="text-xs font-bold uppercase tracking-[0.1em] text-steel-500"
+              className="text-xs font-semibold uppercase tracking-[0.1em] text-steel-500"
             >
               Browse by brand
             </h2>
@@ -258,7 +258,7 @@ export function ProductCatalogue() {
               type="button"
               onClick={clearAll}
               disabled={activeFilterCount === 0}
-              className="shrink-0 text-xs font-bold text-orange-600 underline-offset-4 hover:underline disabled:cursor-not-allowed disabled:text-steel-500 disabled:no-underline"
+              className="shrink-0 text-xs font-semibold text-orange-600 underline-offset-4 hover:underline disabled:cursor-not-allowed disabled:text-steel-500 disabled:no-underline"
             >
               Clear all
             </button>
@@ -316,7 +316,7 @@ export function ProductCatalogue() {
 
         <div className="mb-6 grid gap-4 md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
           <label className="block">
-            <span className="mb-2 block text-xs font-bold uppercase tracking-[0.1em] text-steel-500">
+            <span className="mb-2 block text-xs font-semibold uppercase tracking-[0.1em] text-steel-500">
               Search the catalogue
             </span>
             <span className="flex min-h-12 items-center gap-3 border border-steel-200 bg-white px-4 transition-colors focus-within:border-orange-500">
@@ -356,7 +356,7 @@ export function ProductCatalogue() {
             aria-atomic="true"
           >
             Showing{" "}
-            <span className="font-bold text-navy-950">
+            <span className="font-semibold text-navy-950">
               {filteredProducts.length}
             </span>{" "}
             of {products.length} products
@@ -370,7 +370,7 @@ export function ProductCatalogue() {
 
         <div className="mb-5 lg:hidden">
           <details className="group border border-steel-200 bg-white">
-            <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 text-sm font-bold text-navy-950 marker:hidden">
+            <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 text-sm font-semibold text-navy-950 marker:hidden">
               <span className="inline-flex items-center gap-2">
                 <SlidersHorizontal size={16} aria-hidden="true" />
                 Filters
@@ -439,7 +439,7 @@ export function ProductCatalogue() {
                         />
                       </Link>
                       <div className="flex flex-1 flex-col p-5">
-                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.65rem] font-bold uppercase tracking-[0.09em]">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.65rem] font-semibold uppercase tracking-[0.09em]">
                           <span className="text-orange-600">
                             {product.brand}
                           </span>
@@ -450,10 +450,10 @@ export function ProductCatalogue() {
                             {product.category}
                           </span>
                         </div>
-                        <p className="mt-3 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-steel-500">
+                        <p className="mt-3 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-steel-500">
                           Catalogue model / series
                         </p>
-                        <h2 className="mt-1 text-lg font-bold leading-snug text-navy-950">
+                        <h2 className="mt-1 text-lg font-semibold leading-snug text-navy-950">
                           <Link href={productHref} className="hover:text-orange-600">
                             {product.name}
                           </Link>
@@ -472,7 +472,7 @@ export function ProductCatalogue() {
                         <div className="mt-5 grid gap-2 border-t border-steel-100 pt-4">
                           <Link
                             href={productHref}
-                            className="inline-flex min-h-10 items-center justify-between gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+                            className="inline-flex min-h-10 items-center justify-between gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
                           >
                             View details{" "}
                             <ArrowRight size={15} aria-hidden="true" />
@@ -492,7 +492,7 @@ export function ProductCatalogue() {
               </div>
             ) : (
               <div className="border border-dashed border-steel-300 px-6 py-14 text-center">
-                <h2 className="text-lg font-bold text-navy-950">
+                <h2 className="text-lg font-semibold text-navy-950">
                   No matching products
                 </h2>
                 <p className="mt-2 text-sm text-steel-700">
@@ -500,7 +500,7 @@ export function ProductCatalogue() {
                 </p>
                 <button
                   type="button"
-                  className="mt-5 inline-flex min-h-10 items-center gap-2 text-sm font-bold text-orange-600 underline-offset-4 hover:underline"
+                  className="mt-5 inline-flex min-h-10 items-center gap-2 text-sm font-semibold text-orange-600 underline-offset-4 hover:underline"
                   onClick={clearAll}
                 >
                   Clear all filters <ArrowRight size={14} aria-hidden="true" />
