@@ -28,10 +28,10 @@ export default function BlogPage() {
             </ol>
           </nav>
           <div className="max-w-6xl">
-            <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-steel-700">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-steel-700">
               Engineering insights &amp; guides
             </p>
-            <h1 className="mt-5 text-[clamp(2.5rem,5vw,3.8rem)] font-extrabold leading-[1.08] tracking-[-0.045em] text-navy-950">
+            <h1 className="mt-5 text-[clamp(2.5rem,5vw,3.8rem)] font-semibold leading-[1.08] tracking-[-0.045em] text-navy-950">
               Quantum India Engineering insights
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-7 text-steel-700 sm:text-lg">
@@ -49,10 +49,10 @@ export default function BlogPage() {
               key={article.slug}
               className="flex min-h-[310px] flex-col rounded-[14px] border border-[#d9dee7] bg-white p-6 shadow-sm sm:p-7"
             >
-              <p className="text-xs font-extrabold uppercase tracking-[0.12em] text-navy-900">
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-navy-900">
                 {article.category}
               </p>
-              <h2 className="mt-5 text-xl font-bold leading-snug text-navy-950">
+              <h2 className="mt-5 text-xl font-semibold leading-snug text-navy-950">
                 <Link
                   href={`/blog/${article.slug}`}
                   className="hover:text-orange-600"
@@ -67,7 +67,7 @@ export default function BlogPage() {
                 <time className="text-steel-500">{article.date}</time>
                 <Link
                   href={`/blog/${article.slug}`}
-                  className="inline-flex items-center gap-2 font-bold text-navy-950 hover:text-orange-600"
+                  className="inline-flex items-center gap-2 font-semibold text-navy-950 hover:text-orange-600"
                 >
                   Read <ArrowRight size={15} aria-hidden="true" />
                 </Link>

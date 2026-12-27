@@ -125,7 +125,7 @@ function DesktopDropdown({
         {id === "products" ? (
           <Link
             href="/products"
-            className="flex items-center justify-between border-t border-steel-100 px-6 py-3 text-xs font-bold text-navy-950 hover:text-orange-600"
+            className="flex items-center justify-between border-t border-steel-100 px-6 py-3 text-xs font-semibold text-navy-950 hover:text-orange-600"
             onClick={onClose}
           >
             Browse all products <ArrowUpRight size={15} aria-hidden="true" />
@@ -223,7 +223,7 @@ function MobileDropdown({
         {id === "products" ? (
           <Link
             href={navigation[3].href}
-            className="mobile-navigation-sublink font-bold"
+            className="mobile-navigation-sublink font-semibold"
             onClick={onNavigate}
           >
             {navigation[3].label}

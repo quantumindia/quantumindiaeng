@@ -48,7 +48,7 @@ export function ProductSections() {
             </div>
             <Link
               href="/products/categories"
-              className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
             >
               View all categories <ArrowRight size={16} aria-hidden="true" />
             </Link>
@@ -74,13 +74,13 @@ export function ProductSections() {
                   />
                 </div>
                 <div className="p-5 sm:p-6">
-                  <h3 className="text-lg font-bold text-navy-950">
+                  <h3 className="text-lg font-semibold text-navy-950">
                     {category.title}
                   </h3>
                   <p className="mt-2 min-h-12 text-sm leading-6 text-steel-700">
                     {category.description}
                   </p>
-                  <span className="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.08em] text-navy-950 group-hover:text-orange-600">
+                  <span className="mt-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-navy-950 group-hover:text-orange-600">
                     Explore category <ArrowRight size={15} aria-hidden="true" />
                   </span>
                 </div>
@@ -108,7 +108,7 @@ export function ProductSections() {
             </div>
             <Link
               href="/products"
-              className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
             >
               Browse all products <ArrowRight size={16} aria-hidden="true" />
             </Link>
@@ -133,15 +133,15 @@ export function ProductSections() {
                   />
                 </Link>
                 <div className="flex flex-1 flex-col p-5">
-                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-steel-500">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-steel-500">
                     <span className="text-orange-600">{product.brand}</span>
                     <span aria-hidden="true">/</span>
                     <span>{product.category}</span>
                   </div>
-                  <p className="mt-3 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-steel-500">
+                  <p className="mt-3 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-steel-500">
                     Model
                   </p>
-                  <h3 className="mt-1 text-lg font-bold leading-snug text-navy-950">
+                  <h3 className="mt-1 text-lg font-semibold leading-snug text-navy-950">
                     <Link href={product.href} className="hover:text-orange-600">
                       {product.name}
                     </Link>
@@ -152,13 +152,13 @@ export function ProductSections() {
                   <div className="mt-auto grid grid-cols-[1fr_auto] items-center gap-3 border-t border-steel-100 pt-4">
                     <Link
                       href={product.href}
-                      className="inline-flex min-h-8 items-center gap-2 whitespace-nowrap text-xs font-bold text-navy-950 hover:text-orange-600"
+                      className="inline-flex min-h-8 items-center gap-2 whitespace-nowrap text-xs font-semibold text-navy-950 hover:text-orange-600"
                     >
                       View Product <ArrowRight size={14} aria-hidden="true" />
                     </Link>
                     <Link
                       href={getProductEnquiryHref(product)}
-                      className="inline-flex min-h-8 items-center justify-end gap-2 whitespace-nowrap text-xs font-bold text-orange-600 hover:text-navy-950"
+                      className="inline-flex min-h-8 items-center justify-end gap-2 whitespace-nowrap text-xs font-semibold text-orange-600 hover:text-navy-950"
                     >
                       Request Quote <ArrowUpRight size={14} aria-hidden="true" />
                     </Link>

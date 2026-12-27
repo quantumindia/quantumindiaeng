@@ -41,7 +41,7 @@ export default function ProductsPage() {
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div className="max-w-3xl">
               <span className="eyebrow text-orange-300">Product catalogue</span>
-              <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.5rem)] font-extrabold leading-tight tracking-[-0.045em] text-white">
+              <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.5rem)] font-semibold leading-tight tracking-[-0.045em] text-white">
                 Find the right product for your process.
               </h1>
               <p className="mt-4 max-w-2xl text-sm leading-7 text-white/80 sm:text-base">

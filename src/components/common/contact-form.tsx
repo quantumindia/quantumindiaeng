@@ -320,7 +320,7 @@ function ContactFormFields() {
           </p>
           <a
             href={emailDraftHref}
-            className="mt-3 inline-flex min-h-10 items-center gap-2 font-bold text-orange-600 hover:text-navy-950"
+            className="mt-3 inline-flex min-h-10 items-center gap-2 font-semibold text-orange-600 hover:text-navy-950"
           >
             Open email draft <ArrowUpRight size={15} aria-hidden="true" />
           </a>

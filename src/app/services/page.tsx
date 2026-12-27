@@ -33,7 +33,7 @@ export default function ServicesPage() {
           </nav>
           <div className="max-w-3xl py-10 sm:py-12">
             <span className="eyebrow">Engineering services</span>
-            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-extrabold leading-[1.12] tracking-[-0.045em] text-navy-950">
+            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.045em] text-navy-950">
               Practical guidance for product enquiries.
             </h1>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-steel-700 sm:text-lg sm:leading-8">
@@ -48,7 +48,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-[1440px]">
           <div className="mb-8 max-w-2xl">
             <span className="eyebrow">Service capabilities</span>
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950">
+            <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950">
               Support shaped around the information you provide.
             </h2>
             <p className="mt-4 text-sm leading-7 text-steel-700">
@@ -68,7 +68,7 @@ export default function ServicesPage() {
                   className="scroll-mt-24 min-h-[230px] rounded-lg border border-steel-200 bg-white p-6 transition-colors hover:border-navy-950/25 sm:p-7"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-extrabold text-orange-600">
+                    <span className="text-xs font-semibold text-orange-600">
                       {service.number}
                     </span>
                     <Icon
@@ -77,7 +77,7 @@ export default function ServicesPage() {
                       aria-hidden="true"
                     />
                   </div>
-                  <h3 className="mt-5 text-base font-bold text-navy-950">
+                  <h3 className="mt-5 text-base font-semibold text-navy-950">
                     {service.title}
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -113,7 +113,7 @@ export default function ServicesPage() {
                   key={step}
                   className="border-t border-steel-200 pt-4 text-sm leading-6 text-steel-700"
                 >
-                  <span className="mb-2 block text-xs font-bold text-orange-600">
+                  <span className="mb-2 block text-xs font-semibold text-orange-600">
                     0{index + 1}
                   </span>
                   {step}

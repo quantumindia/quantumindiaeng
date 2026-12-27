@@ -37,7 +37,7 @@ export default function DownloadsPage() {
 
           <div className="max-w-3xl py-10 sm:py-12">
             <span className="eyebrow">Resources</span>
-            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-extrabold leading-[1.12] tracking-[-0.045em] text-navy-950">
+            <h1 className="mt-4 text-[clamp(2.25rem,4vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.045em] text-navy-950">
               Datasheets &amp; Downloads
             </h1>
             <p className="mt-4 max-w-3xl text-sm leading-7 text-steel-700 sm:text-lg sm:leading-8">
@@ -55,7 +55,7 @@ export default function DownloadsPage() {
               <BookOpen size={26} aria-hidden="true" />
             </div>
             <div className="flex-1">
-              <h2 className="text-xl font-bold text-navy-950">
+              <h2 className="text-xl font-semibold text-navy-950">
                 Quantum India Engineering Product Catalogue
               </h2>
               <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -70,7 +70,7 @@ export default function DownloadsPage() {
 
           <div className="mb-5 flex items-center gap-3 border-b border-steel-200 pb-4">
             <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-sky-500" />
-            <h2 className="text-xl font-bold text-navy-950">ARI Armaturen</h2>
+            <h2 className="text-xl font-semibold text-navy-950">ARI Armaturen</h2>
             <span className="ml-auto text-xs text-steel-500">
               {ariProducts.length} products
             </span>
@@ -91,7 +91,7 @@ export default function DownloadsPage() {
                   <div>
                     <Link
                       href={`/products/${product.slug}`}
-                      className="text-sm font-bold text-navy-950 hover:text-orange-600"
+                      className="text-sm font-semibold text-navy-950 hover:text-orange-600"
                     >
                       {product.name}
                     </Link>
@@ -104,7 +104,7 @@ export default function DownloadsPage() {
                       href={withPublicBasePath(datasheet)}
                       target="_blank"
                       rel="noopener"
-                      className="inline-flex min-h-9 items-center gap-2 rounded-md border border-steel-200 px-3 text-xs font-bold text-navy-950 transition-colors hover:border-orange-500 hover:text-orange-600"
+                      className="inline-flex min-h-9 items-center gap-2 rounded-md border border-steel-200 px-3 text-xs font-semibold text-navy-950 transition-colors hover:border-orange-500 hover:text-orange-600"
                     >
                       <FileText size={14} aria-hidden="true" />
                       Datasheet
@@ -116,7 +116,7 @@ export default function DownloadsPage() {
                         )}
                         target="_blank"
                         rel="noopener"
-                        className="inline-flex min-h-9 items-center gap-2 rounded-md border border-steel-200 px-3 text-xs font-bold text-navy-950 transition-colors hover:border-orange-500 hover:text-orange-600"
+                        className="inline-flex min-h-9 items-center gap-2 rounded-md border border-steel-200 px-3 text-xs font-semibold text-navy-950 transition-colors hover:border-orange-500 hover:text-orange-600"
                       >
                         <FileText size={14} aria-hidden="true" />
                         FABA Plus 32.041 / 35.041
@@ -126,7 +126,7 @@ export default function DownloadsPage() {
                       href={withPublicBasePath(manual)}
                       target="_blank"
                       rel="noopener"
-                      className="inline-flex min-h-9 items-center gap-2 rounded-md border border-steel-200 px-3 text-xs font-bold text-navy-950 transition-colors hover:border-orange-500 hover:text-orange-600"
+                      className="inline-flex min-h-9 items-center gap-2 rounded-md border border-steel-200 px-3 text-xs font-semibold text-navy-950 transition-colors hover:border-orange-500 hover:text-orange-600"
                     >
                       <BookOpen size={14} aria-hidden="true" />
                       O&amp;M Manual

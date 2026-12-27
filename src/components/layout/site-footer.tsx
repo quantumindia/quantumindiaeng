@@ -25,7 +25,7 @@ export function SiteFooter() {
             aria-label="Quantum India Engineering home"
             className="inline-flex flex-col"
           >
-            <h2 className="text-xl font-bold tracking-tight text-white">
+            <h2 className="text-xl font-semibold tracking-tight text-white">
               Quantum India Engineering
             </h2>
             <span className="mt-1 text-xs font-medium text-white/65">
@@ -35,7 +35,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h2 className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em]">
+          <h2 className="text-[0.68rem] font-semibold uppercase tracking-[0.14em]">
             Company
           </h2>
           <ul className="mt-4 space-y-2.5">
@@ -53,7 +53,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h2 className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em]">
+          <h2 className="text-[0.68rem] font-semibold uppercase tracking-[0.14em]">
             Product categories
           </h2>
           <ul className="mt-4 space-y-2.5">
@@ -71,7 +71,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h2 className="text-[0.68rem] font-extrabold uppercase tracking-[0.14em]">
+          <h2 className="text-[0.68rem] font-semibold uppercase tracking-[0.14em]">
             Get in touch
           </h2>
           <div className="mt-4 space-y-3 text-xs leading-5 text-white/65">

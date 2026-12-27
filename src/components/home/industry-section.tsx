@@ -32,7 +32,7 @@ export function IndustrySection() {
           </div>
           <Link
             href="/industries"
-            className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
           >
             View all industries <ArrowRight size={16} aria-hidden="true" />
           </Link>
@@ -61,13 +61,13 @@ export function IndustrySection() {
                   </span>
                 </div>
                 <div className="flex min-h-[165px] flex-col p-5 sm:p-6">
-                  <h3 className="text-base font-bold text-navy-950">
+                  <h3 className="text-base font-semibold text-navy-950">
                     {industry.title}
                   </h3>
                   <p className="mt-2 flex-1 text-sm leading-6 text-steel-700">
                     {industry.description}
                   </p>
-                  <span className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-navy-950 group-hover:text-orange-600">
+                  <span className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-navy-950 group-hover:text-orange-600">
                     View solutions <ArrowRight size={14} aria-hidden="true" />
                   </span>
                 </div>

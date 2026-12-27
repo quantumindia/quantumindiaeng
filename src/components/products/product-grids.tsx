@@ -30,13 +30,13 @@ export function ProductCategoryGrid({
             />
           </div>
           <div className="p-6">
-            <h2 className="text-xl font-bold text-navy-950">
+            <h2 className="text-xl font-semibold text-navy-950">
               {category.title}
             </h2>
             <p className="mt-2 text-sm leading-6 text-steel-700">
               {category.description}
             </p>
-            <span className="mt-5 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.08em] text-navy-950 group-hover:text-orange-600">
+            <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-navy-950 group-hover:text-orange-600">
               Explore category <ArrowRight size={15} aria-hidden="true" />
             </span>
           </div>
@@ -63,12 +63,12 @@ export function ProductGrid({ products }: { products: FeaturedProduct[] }) {
               sizes="(max-width: 768px) 100vw, 33vw"
               className="object-contain p-6 transition-transform duration-300 group-hover:scale-[1.03]"
             />
-            <span className="absolute left-4 top-4 bg-white px-3 py-1.5 text-[0.62rem] font-bold uppercase tracking-[0.1em] text-steel-700">
+            <span className="absolute left-4 top-4 bg-white px-3 py-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-steel-700">
               {product.category}
             </span>
           </div>
           <div className="flex items-center justify-between gap-3 p-5">
-            <h2 className="text-lg font-bold text-navy-950">
+            <h2 className="text-lg font-semibold text-navy-950">
               {product.name}
             </h2>
             <span

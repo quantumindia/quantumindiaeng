@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronRight } from "lucide-react";
@@ -52,7 +52,7 @@ export default function AboutPage() {
           <div className="grid items-end gap-8 py-10 sm:py-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
             <div className="max-w-3xl">
               <span className="eyebrow">About Quantum India Engineering</span>
-              <h1 className="mt-4 text-[clamp(2.25rem,4.6vw,4.25rem)] font-extrabold leading-[1.06] tracking-[-0.055em] text-navy-950">
+              <h1 className="mt-4 text-[clamp(2.25rem,4.6vw,4.25rem)] font-semibold leading-[1.06] tracking-[-0.055em] text-navy-950">
                 Engineering support for steam and process systems.
               </h1>
             </div>
@@ -81,7 +81,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1440px] gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
           <div>
             <span className="eyebrow">What we do</span>
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
               Practical product knowledge, applied to the process.
             </h2>
           </div>
@@ -93,7 +93,7 @@ export default function AboutPage() {
             </p>
             <p className="text-sm leading-7 text-steel-700 sm:text-base">
               Our support covers application review, technical coordination,
-              product supply enquiries and available product documentation —
+              product supply enquiries and available product documentation â€”
               keeping recommendations linked to the real operating requirement.
             </p>
           </div>
@@ -105,7 +105,7 @@ export default function AboutPage() {
           <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <div>
               <span className="eyebrow text-orange-300">From Steam Audit to AMC</span>
-              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] sm:text-4xl">
                 Support across the steam-system lifecycle.
               </h2>
             </div>
@@ -115,7 +115,7 @@ export default function AboutPage() {
                   key={step}
                   className="flex min-h-16 items-center gap-4 border-t border-white/20 pt-4"
                 >
-                  <span className="text-xs font-extrabold text-orange-300">
+                  <span className="text-xs font-semibold text-orange-300">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <span className="text-sm font-semibold leading-6 text-white/90">
@@ -132,7 +132,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-[1440px]">
           <div className="mb-8 max-w-2xl">
             <span className="eyebrow">How we work</span>
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
               A clear four-step engineering process.
             </h2>
           </div>
@@ -142,10 +142,10 @@ export default function AboutPage() {
                 key={number}
                 className="rounded-lg border border-steel-200 bg-white p-6"
               >
-                <span className="text-xs font-extrabold text-orange-600">
+                <span className="text-xs font-semibold text-orange-600">
                   {number}
                 </span>
-                <h3 className="mt-4 text-base font-bold text-navy-950">
+                <h3 className="mt-4 text-base font-semibold text-navy-950">
                   {title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -162,13 +162,13 @@ export default function AboutPage() {
           <div className="mb-8 flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <span className="eyebrow">Engineering capabilities</span>
-              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
                 Support shaped around the application.
               </h2>
             </div>
             <Link
               href="/services"
-              className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
             >
               View all services <ArrowRight size={15} aria-hidden="true" />
             </Link>
@@ -179,10 +179,10 @@ export default function AboutPage() {
                 key={service.id}
                 className="rounded-lg border border-steel-200 bg-white p-5 sm:p-6"
               >
-                <span className="text-xs font-extrabold text-orange-600">
+                <span className="text-xs font-semibold text-orange-600">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-4 text-base font-bold text-navy-950">
+                <h3 className="mt-4 text-base font-semibold text-navy-950">
                   {service.title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -199,7 +199,7 @@ export default function AboutPage() {
           <div className="grid gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
             <div>
               <span className="eyebrow">ARI Armaturen</span>
-              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
                 Industrial valve and steam-system products.
               </h2>
               <div className="mt-6 flex h-20 items-center rounded-lg border border-steel-200 bg-white px-6">
@@ -239,7 +239,7 @@ export default function AboutPage() {
               </ul>
               <Link
                 href="/brands"
-                className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-navy-950 hover:text-orange-600"
+                className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-navy-950 hover:text-orange-600"
               >
                 View the ARI product portfolio
                 <ArrowRight size={15} aria-hidden="true" />
@@ -253,7 +253,7 @@ export default function AboutPage() {
         <div className="page-gutter mx-auto max-w-[1440px]">
           <div className="mb-8 max-w-2xl">
             <span className="eyebrow">Rotex product support</span>
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-[-0.04em] text-navy-950 sm:text-4xl">
               Three essentials for confident product support.
             </h2>
           </div>
@@ -279,10 +279,10 @@ export default function AboutPage() {
                 key={title}
                 className="rounded-lg border border-steel-200 bg-white p-6 sm:p-8"
               >
-                <span className="text-xs font-extrabold text-orange-600">
+                <span className="text-xs font-semibold text-orange-600">
                   {number}
                 </span>
-                <h3 className="mt-4 text-lg font-bold text-navy-950">
+                <h3 className="mt-4 text-lg font-semibold text-navy-950">
                   {title}
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-steel-700">
@@ -299,7 +299,7 @@ export default function AboutPage() {
           <div className="flex flex-col gap-6 rounded-lg border border-steel-200 bg-white p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl">
               <span className="eyebrow">Contact</span>
-              <h2 className="mt-3 text-2xl font-bold text-navy-950">
+              <h2 className="mt-3 text-2xl font-semibold text-navy-950">
                 Discuss a steam or process application.
               </h2>
               <p className="mt-3 text-sm leading-6 text-steel-700">

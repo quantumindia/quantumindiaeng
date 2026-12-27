@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { AssemblyExamples } from "@/components/assembly-examples";
@@ -23,7 +23,7 @@ export default function AssemblyPage() {
             </ol>
           </nav>
           <span className="eyebrow">Capability</span>
-          <h1 className="mt-4 max-w-3xl text-[clamp(2.25rem,4vw,3rem)] font-extrabold leading-tight tracking-[-0.045em]">
+          <h1 className="mt-4 max-w-3xl text-[clamp(2.25rem,4vw,3rem)] font-semibold leading-tight tracking-[-0.045em]">
             Assembly &amp; Testing
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-steel-700 sm:text-base">
