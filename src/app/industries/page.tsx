@@ -59,7 +59,11 @@ export default function IndustriesPage() {
                   <div className="relative aspect-[1.6] overflow-hidden bg-paper">
                     <Image
                       src={industry.image}
-                      alt={`${industry.name} industry`}
+                      alt={
+                        industry.slug === "food-beverage"
+                          ? "Food and beverage processing industry and production facility."
+                          : `${industry.name} industry`
+                      }
                       fill
                       sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                       className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"

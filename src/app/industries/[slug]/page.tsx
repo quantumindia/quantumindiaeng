@@ -87,7 +87,11 @@ export default async function IndustryDetailPage({ params }: IndustryPageProps) 
       <section className="relative h-[320px] overflow-hidden sm:h-[400px] lg:h-[480px]">
         <Image
           src={industry.image}
-          alt={`${industry.name} industrial application`}
+          alt={
+            industry.slug === "food-beverage"
+              ? "Food and beverage processing industry and production facility."
+              : `${industry.name} industrial application`
+          }
           fill
           priority
           sizes="100vw"

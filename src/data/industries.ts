@@ -84,7 +84,7 @@ export const industries: Industry[] = [
     name: "Food & beverage",
     description:
       "Flow-control products for production utilities, heating and process services.",
-    image: withPublicBasePath("/images/industries/food_beverage.jpg"),
+    image: withPublicBasePath("/images/industries/food_beverage.webp"),
     applications: ["Dairy", "Breweries", "Edible oils"],
     solutions: ["Steam traps", "Control valves", "Isolation valves"],
     overview:

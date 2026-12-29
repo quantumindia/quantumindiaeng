@@ -51,7 +51,11 @@ export function IndustrySection() {
                 <div className="relative aspect-[1.75] overflow-hidden bg-paper">
                   <Image
                     src={industry.image}
-                    alt=""
+                    alt={
+                      industry.title === "Food & beverage"
+                        ? "Food and beverage processing industry and production facility."
+                        : ""
+                    }
                     fill
                     sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 33vw"
                     className="object-cover transition-transform duration-300 group-hover:scale-[1.04]"

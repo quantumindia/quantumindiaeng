@@ -133,7 +133,7 @@ export const homeContent = {
     {
       title: "Food & beverage",
       description: "Flow solutions for hygienic production and utility systems.",
-      image: withPublicBasePath("/images/industries/food_beverage.jpg"),
+      image: withPublicBasePath("/images/industries/food_beverage.webp"),
       href: "/industries/food-beverage",
     },
     {
